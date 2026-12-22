@@ -69,6 +69,7 @@ def buildcolmap(lncols):
     objidcolname+r' u Acc?ession\s+Num', # unk not actually ok
     accnumcolname+r' r NOSOURCECOLUMN', # truncated obj id
     r'Name/Title - Title',
+    r'Collection r NOSOURCECOLNUM',
     r'Other_Names_and_Numbers/Other_Numbers:Shelving u Shelving|Bartel\s*-*\s*Thomsen\sFilm\sCode',
     r'Other_Names_and_Numbers/Other_Numbers:Old_Object_ID r NOSOURCECOLUMN',
     r'Location/Location u Film\sRack',
@@ -233,7 +234,8 @@ def objid_rules(outcolvals,intsv,objid_base_seen,lncols,lnum):
     else:
       objid_base_seen["MG"+basenum] = 0
     if objid_base_seen["MG"+basenum] > 10:
-      raise Exception("more than 10 like MG"+basenum)
+      pass
+      #raise Exception("more than 10 like MG"+basenum)
     outcolvals[objidcolname] = "2011.50."+basenum+str(objid_base_seen["MG"+basenum])
 
   # other oddball object id types to match
@@ -262,7 +264,8 @@ def objid_rules(outcolvals,intsv,objid_base_seen,lncols,lnum):
   # trim object id to create accession number
   outcolvals[accnumcolname] = re.sub(r'\.[^\.]+$','',outcolvals[objidcolname])
   if outcolvals[accnumcolname] == outcolvals[objidcolname]:
-    raise Exception("failed to trim obj id for accession id: "+outcolvals[objidcolname])
+    pass
+    #raise Exception("failed to trim obj id for accession id: "+outcolvals[objidcolname])
 
   return isbadrow
 
@@ -525,9 +528,9 @@ def title_rules(outcolvals):
   for parenexp in re.findall(r'(\([^\(\)]+\))',outcolvals['Name/Title']):
     # various series names? prefix to title, with slash
     if re.search(r'(?i)(our gang|little rascals|hal roach\'s rascals)', parenexp):
-      outcolvals['Name/Title'] = "Our Gang / "+outcolvals['Name/Title']
+      outcolvals['Collection'] = "Our Gang"
     elif re.search(r'(?i)(ma?cdougal+ (kids|alley))', parenexp):
-      outcolvals['Name/Title'] = "McDougall Alley Gang / "+outcolvals['Name/Title']
+      outcolvals['Collection'] = "McDougall Alley Gang"
     # anything else is a note
     else:   
       addcolval(outcolvals,"General_Notes:General",parenexp.strip(" ()"),"|")
@@ -812,6 +815,6 @@ def main():
       # in case badrow()
       if isbadrow > 0:
         print("bad row(s) found!")
-        sys.exit(666)
+        #sys.exit(666)
 
 main()

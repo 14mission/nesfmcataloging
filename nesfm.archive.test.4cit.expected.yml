@@ -399,7 +399,8 @@
  linenum: 23
 1999.07.41:
  Acquisition/Accession: 1999.07
- Name/Title: Our Gang / Film in Series
+ Name/Title: Film in Series
+ Collection: Our Gang
  Other_Names_and_Numbers/Other_Numbers: [{"http://www.catalogit.me/rdf/ontologies/core/common#hasType": "Shelving", "http://www.catalogit.me/rdf/ontologies/core/common#hasValue": "Flm 087"}]
  Location/Location: r42 s71e
  Condition/Notes: PQ2
