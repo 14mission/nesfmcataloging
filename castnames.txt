@@ -248,6 +248,7 @@ Madge Kirby		# Kirby, Madge; https://lccn.loc.gov/n94094150
 Mae Busch	m\W+busch	# Busch, Mae; https://lccn.loc.gov/n88132359
 Mae Laurel		# Laurel, Mae, 1888-1969; http://viaf.org/viaf/98149717542310951234
 Malcolm St. Clair	malcom st\W*clair	# St. Clair, Malcolm, 1897-1952; https://lccn.loc.gov/n87896455
+Malcolm Stuart Boylan		# Boylan, Malcolm Stuart, 1897-1967;http://id.loc.gov/authorities/names/n88051334
 Marcel Perez	((marcel|fern[áa]ndez)\W*)+per[ée]z|Marcel Fabre|Michel Fabre|Robinet	# Perez, Marcel, -1929; https://lccn.loc.gov/no2014001926
 Margaret Templeton	#tbd
 Margery Meadows	#tbd
@@ -297,6 +298,7 @@ Polly Moran		# Moran, Polly, 1883-1952; https://lccn.loc.gov/n86075612
 Priscilla Dean		# Dean, Priscilla, 1896-1987; https://lccn.loc.gov/n89129709
 Ralph Ceder	ralph ced[ea]r	#nk; Ceder, Ralph; https://lccn.loc.gov/no00038715
 Ray Grey	Ray Gr[ea]y	# Grey, Ray, 1890-1925; https://lccn.loc.gov/n2018072484
+Ray Harris		# Ray Harris; 1884-1971; https://www.imdb.com/name/nm0365222/
 Raymond Griffith		# Griffith, Raymond, -1957; https://lccn.loc.gov/n86105780
 Reggie Morris		# Morris, Reggie, 1886-1928; https://lccn.loc.gov/n2014050166
 René Leprince		# Leprince, René, 1876-1929; https://lccn.loc.gov/no2013090753
@@ -831,6 +833,7 @@ Paul Sloane		# Sloane, Paul, 1893-1963; http://id.loc.gov/authorities/names/n851
 Paul Wegener		# Paul Wegener, 1874-1948; http://id.loc.gov/authorities/names/n81003588
 Philip Hubbard		# Philip Hubbard, 1873-1931 no2019140745  http://id.loc.gov/authorities/names/no2019140745
 Piel Jutzi	Phil Jutzi	# Piel Jutzi, 1896-1946 no99063423  http://id.loc.gov/authorities/names/no99063423
+Pierre Collings		# Collings, Pierre, 1902-1937; http://id.loc.gov/authorities/names/n87911802; https://en.wikipedia.org/wiki/Pierre_Collings
 Pierre Couderc		# Pierre Couderc, 1896-1966; http://id.loc.gov/authorities/names/n2012023276
 Pierre Magnier		# Pierre Magnier no99065565  http://id.loc.gov/authorities/names/no99065565
 Pietro Cossa		# Cossa, Pietro, 1830-1881; None; http://id.loc.gov/authorities/names/n86095986
