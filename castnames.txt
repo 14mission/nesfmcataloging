@@ -330,6 +330,7 @@ Stanley Sandford	(t|tiny)\W+sandford	# nk screen name is "Tiny"; Sandford, Stanl
 Stephen Roberts		# Roberts, Stephen, 1895-1936; https://lccn.loc.gov/no89001235
 Stuart Erwin	Stu Erwin	# Erwin, Stuart, 1903-1967; https://lccn.loc.gov/n86105735
 Sunkist Bathing Beauties (Group)	(the )?sunkist bathing beauties|(mack )?sen+et+'s bathing beauties
+Suzanne De Labroy		# has several credits, but no biographical info is known
 Syd Chaplin		# Chaplin, Syd, 1885-1965 ; https://lccn.loc.gov/n85138483
 Ta'avale		# https://en.wikipedia.org/wiki/Moana_(1926_film); Samoan actress; single name is probably correct, and we're unlikely to find more info
 Thelma Todd	t\W+todd	# Todd, Thelma, 1905-1935; https://lccn.loc.gov/n88159021
@@ -805,6 +806,7 @@ Natalie Ross	Nat Ross	# Natalie Ross; http://id.loc.gov/authorities/names/n20100
 Nazimova	(Alla )?Nazimova	# Nazimova, 1879-1945 ; http://id.loc.gov/authorities/names/n85151664
 Neva Gerber		# Neva Gerber, 1891-1974 no2019124863  http://id.loc.gov/authorities/names/no2019124863
 Nigel De Brulier		# Nigel De Brulier, 1878-1948 no90019258  http://id.loc.gov/authorities/names/no90019258
+Nikolay Popov		# soviet actor with 2 known credits, no bio info
 Nikolaĭ Nademskiĭ	Nikolai Nademsky	# Nikolaĭ Nademskiĭ, 1892-1937 no2013031901  http://id.loc.gov/authorities/names/no2013031901
 Nikolay Cherkasov		# Nikolay Cherkasov, 1903-1966  https://www.wikidata.org/wiki/Q713014  used wikidata as alternative source
 Noah Beery		# Noah Beery, 1882-1946 no2013031901  http://id.loc.gov/authorities/names/no2013031901
