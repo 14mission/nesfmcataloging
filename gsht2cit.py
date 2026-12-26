@@ -421,6 +421,10 @@ def name_rules(outcolvals,specialcols,castnames,castnamecorrections,lnum):
       # apply name normalization rules form castnames file
       for pat in castnamecorrections:
         outcolvals[namefield] = re.sub(r'(?i)(^|,|\|)\s*('+pat+r')\s*(?=$|,|\|)',r'\1'+castnamecorrections[pat],outcolvals[namefield])
+      # some names should be treated as "collection"
+      if re.match(r'(?i)^\W*(billy whiskers)\W*$',outcolvals[namefield]):
+        outcolvals["Collection"] = outcolvals[namefield]
+        outcolvals[namefield] = None
       # check for problematic names
       #for name in outcolvals[namefield].split(","):
       #  if re.search(r'^\s*\w\W+|^\s*\S+\s*$|\/',name) and re.match(r'^\s*(UNKNOWN|Polidor|Oatmeal|Fatima|Dippy-Doo-Dads|W\. C\. Fields|W\. W\. Kelly|J\. Stuart Blackton|C. J. Williams|D\. W\. Griffith|F\. Richard Jones|J\. A\. Howe|N. T. Barrows|D\. Ross Lederman)\s*$',name) == None: # check for names with fn still an initial, and single-word names
@@ -431,7 +435,7 @@ def name_rules(outcolvals,specialcols,castnames,castnamecorrections,lnum):
       #for n in newval.split(","):
       #  print(f"NAME: {n}")
       # check for names not in approved set
-      if len(newval.strip()) > 0:
+      if newval != None and len(newval.strip()) > 0:
         for n in newval.split(","):
           if len(n.strip()) == 0:
             isbadrow += badrow(f"empty name in line {lnum}:{namefield}:"+outcolvals[namefield]+" ("+outcolvals["Name/Title"]+")")
@@ -711,6 +715,15 @@ def main():
   # load cast names and patterns
   castnames, castnamecorrections = loadcastnames("castnames.txt")
 
+  # output file
+  if len(intsvlist) > 0:
+    if len(intsvlist) == 1:
+      outfn = re.sub(r'\.\w+$','',intsvlist[0]) + ".4cit.csv"
+    else:
+      outfn = "nesfm.archive." + ".".join(sorted([re.sub(r'^nesfm\.archive\.','',intsv)[0:3] for intsv in intsvlist])) + ".4cit.csv"
+    print(f"write output to {outfn}")
+    outh = csv.writer(open(outfn,"w"))
+
   # process all input files specified on the command line
   for intsv in intsvlist:
   
@@ -723,12 +736,6 @@ def main():
     print(f"read {intsv}")
     inh = open(intsv)
     lnum = 0
-  
-    # output file
-    outfn = re.sub(r'\.\w+$','',intsv)
-    outfn += ".4cit.csv"
-    print(f"write output to {outfn}")
-    outh = csv.writer(open(outfn,"w"))
   
     # short name of file to put in output
     source = intsv
@@ -816,5 +823,7 @@ def main():
       if isbadrow > 0:
         print("bad row(s) found!")
         #sys.exit(666)
+
+    print("wrote "+outfn)
 
 main()

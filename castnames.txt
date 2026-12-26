@@ -149,7 +149,7 @@ Gus Meins	gus\W+meins\W*our\W*gang\W*	# Meins, Gus, 1893-1940; https://lccn.loc.
 Halbert Brown	hal(bert)? brown	# not in LoC; found in Spehr & Lundquist
 Hal Mohr		# Mohr, Hal, 1894-1974; https://lccn.loc.gov/n87896227
 Hal Roach	#nk; Roach, Hal, 1892-1992; https://lccn.loc.gov/n50051034
-Hal Roach's Rascals (Group)	Our Gang|Little Rascals|Hal Roach's Rascals
+Hal Roach's Rascals (Group)	Our Gang|Little Rascals|Hal Roach's Rascals|Our Gang Kids
 Hal Yates		# Yates, Hal; https://lccn.loc.gov/no2002037689
 Hampton Del Ruth		# Del Ruth, Hampton; https://lccn.loc.gov/no91011434
 Hank Mann	# cf hair and moustache in box in office; Mann, Hank, 1887-1971; https://lccn.loc.gov/n85342797
