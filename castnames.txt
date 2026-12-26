@@ -901,7 +901,7 @@ Spencer Gordon Bennet		# Spencer Gordon Bennet, 1893-1987 no89010405  http://id.
 Stellan Rye		# Stellan Rye http://id.loc.gov/authorities/names/nr97034546
 Stepan Iosifovich Shkurat	Stepan Shkurat	# Stepan Iosifovich Shkurat, 1886-1973 http://id.loc.gov/authorities/names/nr2002018599
 Stephen Vincent Benet		# Benét, Stephen Vincent, 1898-1943; http://id.loc.gov/authorities/names/n50007691
-Sydney Franklin 1870-1931       # not in our listings: Franklin, Sydney, 1870-1931;  http://id.loc.gov/authorities/names/no2011163553; do not confuse with Sidney A. Franklin
+Sydney Franklin 1870-1931	# not in our listings: Franklin, Sydney, 1870-1931;  http://id.loc.gov/authorities/names/no2011163553; do not confuse with Sidney A. Franklin
 Sylvia Breamer		# Sylvia Breamer, -1943 http://id.loc.gov/authorities/names/nr2001039153
 Sylvia Sidney		# Sylvia Sidney, 1910-1999 http://id.loc.gov/authorities/names/nr98003177
 Takeshi Sakamoto		# Takeshi Sakamoto, 1925-2010 nr2007004948
