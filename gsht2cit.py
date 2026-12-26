@@ -154,7 +154,7 @@ def buildcolmap(lncols):
   if len(unexpectedoutputcols) > 0:
     raise Exception("unexpected output column mapping to: "+", ".join(unexpectedoutputcols))
   # check that all input cols were mapped, except ones explicitly known to be unneeded
-  unmappedinputcols = [colnum for colnum in range(len(lncols)) if colnum not in colmap.values() and re.search(r'(?i)(created \d+\/|updated \d+\/|catalog\W*it|filed by director or star|sorted by director or catagory|^\s*$)',lncols[colnum]) == None]
+  unmappedinputcols = [colnum for colnum in range(len(lncols)) if colnum not in colmap.values() and re.search(r'(?i)(created \d+\/|updated \d+\/|catalog\W*it|sorted by director or catagory|^\s*$)',lncols[colnum]) == None]
   if len(unmappedinputcols) > 0:
     raise Exception("unmapped input cols: "+", ".join(lncols[colnum] for colnum in unmappedinputcols))
 
@@ -751,6 +751,7 @@ def main():
       lnum += 1
       lncols = ln.split("\t")
       lncols[-1] = lncols[-1].strip()
+      lncols = [re.sub(r'^"|"$','',re.sub(r'""','"',col)) for col in lncols] # undo stupid double-quote escaping
   
       # header line?
       # map input cls to output cols
