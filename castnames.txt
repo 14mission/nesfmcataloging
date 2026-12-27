@@ -17,10 +17,10 @@ A. Massard	armand\W*massard	# Massard, A. (Armand), 1884-; https://lccn.loc.gov/
 André Deed		# Deed, André, 1884-1938; https://lccn.loc.gov/no2002030256
 Andy Clyde		# Clyde, Andy, 1892-1967; https://lccn.loc.gov/n87847189
 Anita Garvin		# Garvin, Anita, 1907-1994; see row 20
-Archie Burke	#tbd
+Archie Burke		# tbd
 Arthur Hotaling		# Hotaling, Arthur, 1873-1938; https://lccn.loc.gov/no2018108492
 Arthur Lake		# Lake, Arthur, 1905-1987; https://lccn.loc.gov/n87896366
-Arthur Trimble	#tbd
+Arthur Trimble		# https://www.wikidata.org/wiki/Q87305843
 Arvid E. Gillstrom		# Gillstrom, Arvid E., 1889-1935; https://lccn.loc.gov/n2009018181
 Babe London		# London, Babe, 1901-1980; https://lccn.loc.gov/no2011186271
 Baptiste Léon Géraud	Baptiste L[eé]on G[ée]raud	#tbd
@@ -81,7 +81,7 @@ David Kirkland		# Kirkland, David, 1878-1964; https://lccn.loc.gov/n2018014265
 Dell Henderson		# Henderson, Dell, 1877-1956; https://lccn.loc.gov/n85151845
 Del Lord		# Lord, Del, 1894-1970; https://lccn.loc.gov/n85378950
 Diana Serra Cary	baby peggy	# aka Baby Peggy; https://id.loc.gov/authorities/names/n93118649.html
-Dick Lee	#tbd
+Dick Lee		# tmdb: Dick Lee; 1872-1931; 1192712
 Dippy-Doo-Dads (Animals)	(the )?dippy\W*doo\W*dads
 Dorothy Devore		# Devore, Dorothy, 1899-1976; https://lccn.loc.gov/nr98025570
 Dot Farley		# Farley, Dot, 1881-1971; https://lccn.loc.gov/n93099080
@@ -154,7 +154,7 @@ Hal Yates		# Yates, Hal; https://lccn.loc.gov/no2002037689
 Hampton Del Ruth		# Del Ruth, Hampton; https://lccn.loc.gov/no91011434
 Hank Mann	# cf hair and moustache in box in office; Mann, Hank, 1887-1971; https://lccn.loc.gov/n85342797
 Hannah Washington		# aka Oatmeal; https://www.wikidata.org/wiki/Q28374237
-Harold Beaudine	#nk; tbd in eb's list
+Harold Beaudine		# tmdb: Harold Beaudine; 1894-1949; 1158661
 Harold Lloyd		# Lloyd, Harold, 1893-1971; https://lccn.loc.gov/n50050609
 Harry C. Mathews	harry\W+matthews	#tbd
 Harry Depp		# Depp, Harry, 1883-1957; https://lccn.loc.gov/n85376840
@@ -169,7 +169,7 @@ Helen Holmes	#nk
 Henry Gambart	Henr[iy] Gambart	# Gambart, Henry, 1877-1935; http://viaf.org/viaf/185986757
 Henry Lehrman		# Lehrman, Henry, 1886-1946; https://lccn.loc.gov/n85138207
 Herbert Rice		# https://www.wikidata.org/wiki/Q19629657
-Hermann Böttcher		# Boettcher, Hermann 1866-1935; https://viaf.org/en/viaf/59830652
+Hermann Boettcher	Hermann Böttcher	# Boettcher, Hermann 1866-1935; https://viaf.org/en/viaf/59830652
 Herman Raymaker	herman\W*c\W*raymaker	# Raymaker, Herman, 1893-1944; https://lccn.loc.gov/n87896345
 Hilliard Karr	hilli?ard karr	# Karr, Hilliard; http://viaf.org/viaf/107074547
 Hobart Bosworth	hobar?t\sbosworth	# nk
@@ -181,7 +181,7 @@ Jack Duffy	j\W+duffy	# Duffy, Jack, 1882-1939; https://lccn.loc.gov/no90006702
 Jackie Coogan		# Coogan, Jackie, 1914-1984; https://lccn.loc.gov/n88100818
 Jackie Dailey	Jackie\s*\/Jack\s+Dailey	#tbd
 James Aubrey	jimmy\W+aubrey	# Aubrey, James; https://lccn.loc.gov/no91024700
-James D. Davis	james\W+(d\W+)?davis	#tbd
+James D. Davis	james\W+(d\W+)?davis	# tmdb: James D. Davis; 1889-1944; 1158159
 James Finlayson	(j)\W+finlayson	# Finlayson, James, 1887-1953; https://lccn.loc.gov/n87847852
 James Parrott	(paul|jim|jimmy) par+ot+	# Parrott, James, 1898-1939 ; https://lccn.loc.gov/n87847847
 James Stuart Blackton	j\W*stuart\W*blackton	# Blackton, James Stuart, 1875-1941; https://lccn.loc.gov/n84165053
@@ -203,7 +203,7 @@ Johnny Arthur		# Arthur, Johnny, 1883-1951; https://lccn.loc.gov/no2008034910
 John Tansey		# Tansey, John; https://lccn.loc.gov/n94022602
 John T. Dillon	john\W+dillon	# Dillon, John T., 1876-1937; https://lccn.loc.gov/no2009036680
 Joseph Belmont	#tbd
-Joseph Burke	#tbd
+Joseph Burke 1870-1933	joseph burke	# https://lccn.loc.gov/n2024006433; there are other JB's, but this is the one in our collection
 Joseph Henabery		# Henabery, Joseph, 1887-1976; https://lccn.loc.gov/n93121498
 Joseph Maddern		# Maddern, Joseph; https://lccn.loc.gov/no2011038431
 Kate Price		# Price, Kate, 1872-1943; https://lccn.loc.gov/n91100467
@@ -272,7 +272,7 @@ Mildred June		# June, Mildred, 1906-1940; https://lccn.loc.gov/n93057236
 Minerva Courtney	#nk
 Minnie Devereaux	Minnie Prevost	# Devereaux, Minnie, 1891-1984; https://lccn.loc.gov/no2003000459
 Minta Durfee	(minta|m|martha|araminta)\W*dur?fr?ee(\W*arbuckle)?	# Durfee, Minta, -1975; https://lccn.loc.gov/n85138205
-Monte Collins	#tbd
+Monte Collins 1898-1951	Monte Collins	# Monte Collins; 1898-1951; http://id.loc.gov/authorities/names/n85378874; tmdb: Monte Collins; 1898-1951; 10529 matchingfilms: honeymooniacs
 Monty Banks Jr	mont(e|y) banks\W+(jr|junior)
 Monty Banks	mont(e|y) banks	# Banks, Monte, 1897-1950; https://lccn.loc.gov/n87914414
 Neal Burns		# Burns, Neal, 1890-1969; https://lccn.loc.gov/n85138217
@@ -303,11 +303,11 @@ Raymond Griffith		# Griffith, Raymond, -1957; https://lccn.loc.gov/n86105780
 Reggie Morris		# Morris, Reggie, 1886-1928; https://lccn.loc.gov/n2014050166
 René Leprince		# Leprince, René, 1876-1929; https://lccn.loc.gov/no2013090753
 Richard Jones	(f(rank)?\W+)?richard jones	# Jones, Richard, 1893-1930; see row 127
-Richard Wallace	#tbd
+Richard Wallace 1894-1951	Richard Wallace	# others with same name, only this one in our collection
 Robert Bolder		# Bolder, Robert, 1859-1937; https://lccn.loc.gov/n93046150
 Robert McGowan	robert\W*(f\W*)?mcgowan	# McGowan, Robert, 1901-1955; https://lccn.loc.gov/n87911843
 Robert P. Kerr	robert\W*p\W*kerr	# Kerr, Robert P. 1892-1960; http://viaf.org/viaf/86515159
-Robin Williamson	#tbd
+Robin Williamson		# tmdb: Robin Williamson; 1889-1935; 33950
 Rob Wagner		# Wagner, Rob, 1872-1942; https://lccn.loc.gov/n85048292
 Roland H. Totheroh	roland\W*(h\W*)?totheroh	# Totheroh, Roland H., 1890-1967; https://lccn.loc.gov/n85138245
 Roscoe Arbuckle	(r)\W+arbuckle|roscoe\W*fatty\W*arbuckle	# Arbuckle, Roscoe, 1887-1933; https://lccn.loc.gov/n85138204
@@ -357,11 +357,11 @@ Willard Louis	Will Louis	# Louis, Willard, 1886-1926; https://lccn.loc.gov/no940
 William Beaudine		# Beaudine, William, 1892-1970; https://lccn.loc.gov/n89129671
 William Franey	(Billy|William) Franey	# Franey, William, 1885-1940; https://lccn.loc.gov/n88226164
 William Garwood		# Garwood, William, 1884-1950; https://lccn.loc.gov/nr00009795
-William Holland	#tbd
+William Holland		# tmdb: William Holland; 1896-1972; 7655
 William S. Campbell	william\W*campbell	# Campbell, William S., 1884-1972; https://lccn.loc.gov/no2013109998
-William Watson	#tbd
+William Watson 1896-1967	(william|billy) watson	# https://lccn.loc.gov/n85199165; silent child actor also named william watson/ billy watson
 Will Rogers		# Rogers, Will, 1879-1935; https://lccn.loc.gov/n79022274
-W. W. Kelly	#nk: one-off
+W. W. Kelly		#nk: one-off
 # adds from features
 Abel Gance	# http://id.loc.gov/authorities/names/n82080740
 Abram Matveevich Room	Abram Room # Room, Abram Matveevich, 1894-1976; http://id.loc.gov/authorities/names/nr90025556
@@ -370,7 +370,7 @@ A. Edward Sutherland	# Sutherland, A. Edward (Albert Edward), 1897-1973; http://
 Alan Crosland		# Crosland, Alan, 1894-1936; http://id.loc.gov/authorities/names/n85151910
 Alan Hale 1892-1950	alan hale	# Hale, Alan, 1892-1950 ; http://id.loc.gov/authorities/names/n85342735
 Albert Dieudonné		# Dieudonné, Albert ; http://id.loc.gov/authorities/names/n86041321
-Albert J. Kelley	Albert H. Kelley	# Kelley, Albert J. (Albert Jerome); http://id.loc.gov/authorities/names/n93012827 this one is a wild case but yes it's Albert J. Kelley
+Albert Kelley	Albert ([HJ]\W+)?Kelley	# Kelley, Albert J. (Albert Jerome); http://id.loc.gov/authorities/names/n93012827 this one is a wild case but yes it's Albert J. Kelley
 Albert Parker		# Parker, Albert, 1885-1974 ; http://id.loc.gov/authorities/names/n88226453
 Albert Rogell	Albert S\W+Rogell	# Rogell, Albert, 1901-1988 ; http://id.loc.gov/authorities/names/n87911847
 Aleksander Chistyakov	Aleksande?r Chistyakov	# Chistyakov, Alexander; http://id.loc.gov/authorities/names/no2016045504
@@ -385,7 +385,7 @@ Alfred E. Green		# Green, Alfred E., 1889-1960 ; http://id.loc.gov/authorities/n
 Alfred Hitchcock		# Hitchcock, Alfred, 1899-1980 ; http://id.loc.gov/authorities/names/n79027022
 Alfred Santell		# Santell, Alfred, 1895-1981 ; http://id.loc.gov/authorities/names/n87847795
 Alice Brady		# Brady, Alice, 1892-1939 ; http://id.loc.gov/authorities/names/n85376848
-Alice Duer Miller	# Miller, Alice Duer, 1874-1942; http://id.loc.gov/authorities/names/n83057208
+Alice Duer Miller		# Miller, Alice Duer, 1874-1942; http://id.loc.gov/authorities/names/n83057208
 Alice Joyce		# Joyce, Alice ; http://id.loc.gov/authorities/names/n93030323
 Alice Terry 1899-1987	alice terry	# Terry, Alice, 1899-1987 ; http://id.loc.gov/authorities/names/n85185283
 Alice Tissot		# Tissot, Alice, 1895-1971 ; http://id.loc.gov/authorities/names/no2001058632
@@ -449,7 +449,7 @@ Carl Brisson		# Brisson, Carl, 1893-1958 ; http://id.loc.gov/authorities/names/n
 Carl De Vogt	Carl de Vogt	# De Vogt, Carl, 1885-1970 no2008052805
 Carl Koch		# Koch, Carl, 1892-1963 ; http://id.loc.gov/authorities/names/no2004117062
 Carl Theodor Dreyer	Carl Theodor Dreyer?	# Dreyer, Carl Theodor, 1889-1968 n78094058; http://id.loc.gov/authorities/names/n78094058
-Carl Van Vechten	# Van Vechten, Carl, 1880-1964; 1880-1964; http://id.loc.gov/authorities/names/n78095475
+Carl Van Vechten		# Van Vechten, Carl, 1880-1964; 1880-1964; http://id.loc.gov/authorities/names/n78095475
 Carlyle Blackwell		# Blackwell, Carlyle, 1888-1955 ; http://id.loc.gov/authorities/names/n92004064
 Carmelita Geraghty		# Geraghty, Carmelita, 1901-1966 ; http://id.loc.gov/authorities/names/no2010037063
 Carol Dempster		# Dempster, Carol ; http://id.loc.gov/authorities/names/n92117481
@@ -477,7 +477,7 @@ Claire Bloom		# Bloom, Claire, 1931- ; http://id.loc.gov/authorities/names/n8104
 Claire Windsor		# Windsor, Claire ; http://id.loc.gov/authorities/names/n93075209
 Clara Bow		# Bow, Clara, 1905-1965 ; http://id.loc.gov/authorities/names/n87914340
 Clara Kimball Young		# Young, Clara Kimball, 1890-1960 ; http://id.loc.gov/authorities/names/n80016854
-Clara Louise Burnham	# Burnham, Clara Louise, 1854-1927; http://id.loc.gov/authorities/names/n90696142
+Clara Louise Burnham		# Burnham, Clara Louise, 1854-1927; http://id.loc.gov/authorities/names/n90696142
 Clara Williams		# Williams, Clara, 1888-1928 ; http://id.loc.gov/authorities/names/n89129687
 Clarence Brown	C\W* Brown	# Brown, Clarence, 1890-1987 ; http://id.loc.gov/authorities/names/n85151871
 Clarence Handyside		# Handyside, Clarence, 1854-1931 ; http://id.loc.gov/authorities/names/no2008186249
@@ -507,7 +507,7 @@ Doris Schroeder		# Schroeder, Doris (no dates in LoC); http://id.loc.gov/authori
 Dorothy Arzner		# Arzner, Dorothy, 1900-1979 ; http://id.loc.gov/authorities/names/n87856315
 Dorothy Dalton		# Dalton, Dorothy, 1893-1972 ; http://id.loc.gov/authorities/names/n88226323
 Dorothy Davenport		# Davenport, Dorothy, 1896-1977 ; http://id.loc.gov/authorities/names/n89129736
-Dorothy De Jagers	# De Jagers, Dorothy; None; http://id.loc.gov/authorities/names/n96052675
+Dorothy De Jagers		# De Jagers, Dorothy; None; http://id.loc.gov/authorities/names/n96052675
 Dorothy Gish		# Gish, Dorothy ; http://id.loc.gov/authorities/names/no98029445
 Dorothy Mackaill		# Mackaill, Dorothy, 1903-1990 ; http://id.loc.gov/authorities/names/n88236994
 Dorothy Phillips		# Phillips, Dorothy, 1889-1980 ; http://id.loc.gov/authorities/names/n85173804
@@ -535,7 +535,7 @@ Eleanor Boardman		# Boardman, Eleanor, 1898-1991 ; http://id.loc.gov/authorities
 Elmer Clifton		# Clifton, Elmer, 1890-1949 ; http://id.loc.gov/authorities/names/n87847812
 Elmo Lincoln		# Lincoln, Elmo, 1889-1952 ; http://id.loc.gov/authorities/names/n88034514
 Émile Chautard	Emile Chautard	# Chautard, Émile, 1864-1934 ; http://id.loc.gov/authorities/names/n85183892
-Ėmilʹ Galʹ	Emil Gal	# Galʹ, Ėmilʹ, 1898-1960 ; http://id.loc.gov/authorities/names/no2023133090
+Emilʹ Galʹ	[ĖE]mil Gal	# Galʹ, Ėmilʹ, 1898-1960 ; http://id.loc.gov/authorities/names/no2023133090
 Emil Jannings		# Jannings, Emil, 1884-1950 ; http://id.loc.gov/authorities/names/n87896209
 Emmy Lynn		# Lynn, Emmy, 1889-1978 ; http://id.loc.gov/authorities/names/n2023057208
 Emory Johnson		# Johnson, Emory, -1960 ; http://id.loc.gov/authorities/names/n89129737
@@ -547,7 +547,7 @@ Ernest C. Warde		# Warde, Ernest C., 1874-1923 ; http://id.loc.gov/authorities/n
 Ernest Torrence		# Torrence, Ernest, 1878-1933 ; http://id.loc.gov/authorities/names/n93036300
 Ernst Deutsch		# Deutsch, Ernst, 1890-1969 ; http://id.loc.gov/authorities/names/no90019259
 Ernst Lubitsch		# Lubitsch, Ernst, 1892-1947 ; http://id.loc.gov/authorities/names/n50043553
-Ėsfirʹ Ilʹinichna Shub	Esfir Shub	# Shub, Ėsfirʹ Ilʹinichna, 1894-1959 ; http://id.loc.gov/authorities/names/no91026733
+Esfirʹ Ilʹinichna Shub	Esfir Shub	# Shub, Ėsfirʹ Ilʹinichna, 1894-1959 ; http://id.loc.gov/authorities/names/no91026733
 Estelle Taylor		# Taylor, Estelle, 1894-1958 ; http://id.loc.gov/authorities/names/no90021486
 Eugene O'Neill		# O'Neill, Eugene, 1888-1953; https://id.loc.gov/authorities/names/n79092602.html 1888-1953
 Eugene P. Lyle Jr.	eugene(\W*p)?\W*lyle(\W*jr\W*)?	# not in LoC; datesd maybe 1873-1962
@@ -567,7 +567,7 @@ Frank Brownlee		# Brownlee, Frank, 1874-1948 ; http://id.loc.gov/authorities/nam
 Frank Capra		# Capra, Frank, 1897-1991; 1897-1991; http://id.loc.gov/authorities/names/n79148917
 Frank Lloyd		# Lloyd, Frank, 1887-1960 ; http://id.loc.gov/authorities/names/n85151571
 Frank Merrill		# Merrill, Frank, -1966 ; http://id.loc.gov/authorities/names/n93084351
-Frank O'Connor		# note: there's another actor with the same name, but seems to have only had uncredited bit parts
+Frank O'Connor 1882-1959	Frank O'Connor	# note: there's another actor with the same name, but seems to have only had uncredited bit parts
 Frank Perugini	Frank Per[eu]gini	# Perugini, Frank; http://id.loc.gov/authorities/names/n93011181
 Frank S. Mattison		# Mattison, Frank S. 1890-1967
 Frank Urson		# Urson, Frank ; http://id.loc.gov/authorities/names/no2010162538
@@ -585,7 +585,7 @@ Gaylord Carter		# composer/accompanist ; https://www.wikidata.org/wiki/Q5528842
 G. B. Samuelson		# G. B. Samuelson (1889-1947)
 George Bancroft		# Bancroft, George, 1882-1956 n85199187
 George Beban		# Beban, George no2008111286
-George B. Seitz	George Seitz	# Seitz, George B., 1888-1944 ; nb Seitz, George B., 1915-2002 "Jr", TV director
+George B. Seitz 1915-2002	George (b\W+)?Seitz	# Seitz, George B., 1888-1944 ; nb Seitz, George B., 1915-2002 "Jr", TV director
 George C. Stoney	G. Stoney	# Stoney, George C. http://id.loc.gov/authorities/names/n85305580
 George Fawcett		# https://en.wikipedia.org/wiki/George_Fawcett
 George Fitzmaurice		# Fitzmaurice, Geo. (George), 1885-1940 n86075655
@@ -598,7 +598,7 @@ Georges Vaultier	Georges? Vaultier	# Vaultier, George  https://viaf.org/en/viaf/
 George Terwilliger		# Terwilliger, George, 1882-1970 n91042819
 George Walsh		# Walsh, George, 1892-1981 no97008163
 Georg Reimers		# Reimers, Georg, 1860-1936 http://id.loc.gov/authorities/names/nr96032637
-Georg Wilhelm Pabst	G\W+W\W+Pabst # Pabst, G. W. (Georg Wilhelm), 1885-1967	; http://id.loc.gov/authorities/names/n82233228
+G. W. Pabst	G(eorge?)?\W+W\W+Pabst # Pabst, G. W. (Georg Wilhelm), 1885-1967	; http://id.loc.gov/authorities/names/n82233228
 Gerald C. Duffy		# Duffy, Gerald C., -1928; http://id.loc.gov/authorities/names/no2008015786; tmdb: Gerald C. Duffy; 1896-1928; 1363919
 Geraldine Farrar		# Farrar, Geraldine, 1882-1967 n81090616
 Gerhart Hauptmann		# Hauptmann, Gerhart, 1862-1946; http://id.loc.gov/authorities/names/n80076391
@@ -675,7 +675,7 @@ James P. Hogan		# Hogan, James P., 1890-1943
 Jane Gail		# Gail, Jane, 1890-1963
 Jane Grey		# Grey, Jane, 1883-1944
 Jane Novak		# Novak, Jane|Novak, Jane, 1896-1990|Novak, Janet M., 1965- n88276567
-Jane R. Mercer	Jane Mercer	# Mercer, Jane R.|Mercer, Janet n85386712
+Jane Mercer	Jane (R\W+)?Mercer	# Mercer, Jane R.|Mercer, Janet n85386712
 Janet Gaynor		# Gaynor, Janet 1906-1984; http://id.loc.gov/authorities/names/n80016844
 J. B. Warner	j\W+b\W+warner	# Warner, J. B. 1895-1924; http://viaf.org/viaf/103249905  used VIAF as alt source
 Jean Debucourt		# Debucourt, Jean, 1894-1958; http://id.loc.gov/authorities/names/no97077076
@@ -719,7 +719,7 @@ Julian West		# West, Julian, 1904-1981; https://en.wikipedia.org/wiki/Nicolas_de
 J. Warren Kerrigan	j(ack)?\W*warren\W*kerrigan	# Kerrigan, J. Warren (Jack Warren), 1879-1947; http://id.loc.gov/authorities/names/n88226400
 Karel Lamac		# Lamač, Karel, 1898-1952; http://id.loc.gov/authorities/names/no2006041049
 Karlheinz Martin	Karl Heinz Martin	# Martin, Karlheinz, 1886-1948; http://id.loc.gov/authorities/names/no2011080137
-Karl-Ludwig Schröder	karl\W+ludwig\s+schr(o|oe|ö)der	# loc: Schrøder, Karl-Ludwig (no dates); http://id.loc.gov/authorities/names/no2011138780; en.wikipedia.org/wiki/Karl_Ludwig_Schröder 1877-1940
+Karl-Ludwig Schroeder	karl\W+ludwig\s+schr(o|oe|ö)der	# loc: Schrøder, Karl-Ludwig (no dates); http://id.loc.gov/authorities/names/no2011138780; en.wikipedia.org/wiki/Karl_Ludwig_Schröder 1877-1940
 Katherine Hilliker		# Hilliker, Katharine, 1885-1965; http://id.loc.gov/authorities/names/n85199233
 Kenneth Ware		# no correct LoC entry; tmdb: Kenneth Ware; UNK-UNK; 219110
 King Baggott	King Baggot+	# Baggott, King, 1879-1948; http://id.loc.gov/authorities/names/no89006224
@@ -807,7 +807,7 @@ Nazimova	(Alla )?Nazimova	# Nazimova, 1879-1945 ; http://id.loc.gov/authorities/
 Neva Gerber		# Neva Gerber, 1891-1974 no2019124863  http://id.loc.gov/authorities/names/no2019124863
 Nigel De Brulier		# Nigel De Brulier, 1878-1948 no90019258  http://id.loc.gov/authorities/names/no90019258
 Nikolay Popov		# soviet actor with 2 known credits, no bio info
-Nikolaĭ Nademskiĭ	Nikolai Nademsky	# Nikolaĭ Nademskiĭ, 1892-1937 no2013031901  http://id.loc.gov/authorities/names/no2013031901
+Nikolai Nademskii	Nikolai Nademsky	# Nikolaĭ Nademskiĭ, 1892-1937 no2013031901  http://id.loc.gov/authorities/names/no2013031901
 Nikolay Cherkasov		# Nikolay Cherkasov, 1903-1966  https://www.wikidata.org/wiki/Q713014  used wikidata as alternative source
 Noah Beery		# Noah Beery, 1882-1946 no2013031901  http://id.loc.gov/authorities/names/no2013031901
 Norman Kerry		# Norman Kerry, 1894-1956; http://id.loc.gov/authorities/names/n94036727
@@ -913,14 +913,14 @@ Theodore Reed		# Theodore Reed, 1887-1959 no90004657  http://id.loc.gov/authorit
 Theodore Wharton		# Theodore Wharton, 1875-1931 no2008014617  http://id.loc.gov/authorities/names/no2008014617
 Thomas Bentley		# Thomas Bentley, 1880-1950 no2009132529  http://id.loc.gov/authorities/names/no2009132529
 Thomas H. Ince	t(homas)?\W*h\W*ince	# Ince, Thomas H.; http://id.loc.gov/authorities/names/n85221652
-Thomas Jefferson		# Thomas Jefferson, 1732-1807 no2009020036  http://id.loc.gov/authorities/names/no2009020036
+Thomas L. Jefferson	thomas (l\W+)?jefferson	# Thomas Jefferson, 1732-1807 no2009020036  http://id.loc.gov/authorities/names/no2009020036
 Thomas Meighan		# Thomas Meighan, 1879-1936; http://id.loc.gov/authorities/names/n85376743
 Tod Browning		# Tod Browning, 1880-1962; http://id.loc.gov/authorities/names/n82234652
 Tom Forman		# Tom Forman, 1893-1926 http://id.loc.gov/authorities/names/nr2002009527
 Tom Mix		# Tom MIx, 1880-1940; http://id.loc.gov/authorities/names/n80161522
 Travers Vale		# Travers Vale, 1865-1927; http://id.loc.gov/authorities/names/n85376858
 Urban Gad		# Urban Gad, 1879-1947 no2013063165  http://id.loc.gov/authorities/names/no2013063165
-Valeriĭ Inkizhinov	Valéry Inkijinoff	# Valeriĭ Inkizhinov, 1895-1973 no2009173523  http://id.loc.gov/authorities/names/no2009173523
+Valerii Inkizhinov	Valéry Inkijinoff	# Valeriĭ Inkizhinov, 1895-1973 no2009173523  http://id.loc.gov/authorities/names/no2009173523
 Vera Baranovskaya		# Vera Baranovskaya, 1885-1935 http://id.loc.gov/authorities/names/nr97034894
 Vera Reynolds		# Vera Reynolds, 1899-1962  https://www.wikidata.org/wiki/Q7920824  used wikidata as alternative source
 Victor A. Turin		# Victor A. Turin, 1895–1945  https://www.wikidata.org/wiki/Q348295  used wikidata as alternative source
@@ -953,7 +953,7 @@ Wilfred Noy		# Wilfred Noy, 1883-1948; http://id.loc.gov/authorities/names/n9309
 William A. Seiter		# William A. Seiter, 1892-1964; http://id.loc.gov/authorities/names/n87896244
 William A. Wellman		# William A. Wellman, 1896-1975; http://id.loc.gov/authorities/names/n82129116
 William Boyd		# William Boyd 1952  https://www.wikidata.org/wiki/Q722103
-William Churchill deMille	William C\W+de ?Mille	# William Churchill deMille, 1878-1955  https://www.wikidata.org/wiki/Q454464  used wikidata as alternative source
+William C. De Mille	William C(hurchill)?\W+de ?Mille	# William Churchill deMille, 1878-1955  https://www.wikidata.org/wiki/Q454464  used wikidata as alternative source
 William Duncan		# William Duncan, -1795 no2016134962  http://id.loc.gov/authorities/names/no2016134962
 William Farnum		# William Farnum, 1876-1953; http://id.loc.gov/authorities/names/n87847725
 William K. Howard		# William K. Howard, 1899-1954 no89005096  http://id.loc.gov/authorities/names/no89005096
@@ -965,7 +965,7 @@ Willy Fritsch		# Willy Fritsch, 1901-1973 http://id.loc.gov/authorities/names/nr
 Winchell Smith		# Winchell Smith, 1871-1933  https://www.wikidata.org/wiki/Q16856861  used wikidata as alternative source
 W. W. Young		# W. W. Young, (Motion picture director) no2016123062  http://id.loc.gov/authorities/names/no2016123062
 Yakima Canutt		# Yakima Canutt, 1895-1986; http://id.loc.gov/authorities/names/n79098039
-Yasujirō Ozu	Yasujirô Ozu	# Yasujirō Ozu, 1903-1963; http://id.loc.gov/authorities/names/n82116259
+Yasujiro Ozu	Yasujirô Ozu	# Yasujirō Ozu, 1903-1963; http://id.loc.gov/authorities/names/n82116259
 Yuliya Solntseva		# Yuliya Solntseva, 1901-1989  https://www.wikidata.org/wiki/Q2547318  used wikidata as alternative source
 ZaSu Pitts	zasu pitts	# ZaSu Pitts, 1898-1963; http://id.loc.gov/authorities/names/n87860264
 Zion Myers		# Myers, Zion, 1898-1948; 1898-1948; http://id.loc.gov/authorities/names/n87896231
