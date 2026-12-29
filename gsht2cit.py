@@ -273,7 +273,7 @@ def film_format_rules(outcolvals,lncols,lnum):
   isbadrow = 0
 
   # extract parenthetical comments with film gauge info not actually specifying the gauge of this print
-  Gauge_comment_match = re.match(r'(?i)^(.*?)\(+((?:use|print\W+[A-Z]\W+is|pA is)\s+(?:16|35)\s*m\W*m(?:\W+(?:print|for shows))*)\s*\)+(.*)$', outcolvals["Name/Title"])
+  Gauge_comment_match = re.match(r'(?i)^(.*?)\(+((?:use|print\W+[A-Z]\W+is|pA is|reduction from)\s+(?:16|35)\s*m\W*m(?:\W+(?:print|for shows))*)\s*\)+(.*)$', outcolvals["Name/Title"])
   if Gauge_comment_match != None:
     addcolval(outcolvals,"General_Notes:General",Gauge_comment_match.group(2).strip(" ()"),"|")
     outcolvals["Name/Title"] = wsnorm(Gauge_comment_match.group(1)+" "+Gauge_comment_match.group(3))
