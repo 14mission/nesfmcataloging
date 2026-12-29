@@ -271,6 +271,12 @@ def objid_rules(outcolvals,intsv,objid_base_seen,lncols,lnum):
 
 def film_format_rules(outcolvals,lncols,lnum):
   isbadrow = 0
+
+  # extract parenthetical comments with film gauge info not actually specifying the gauge of this print
+  Gauge_comment_match = re.match(r'(?i)^(.*?)\(+((?:use|print\W+[A-Z]\W+is|pA is)\s+(?:16|35)\s*m\W*m(?:\W+print)?)\s*\)+(.*)$', outcolvals["Name/Title"])
+  if Gauge_comment_match != None:
+    addcolval(outcolvals,"General_Notes:General",Gauge_comment_match.group(2).strip(" ()"),"|")
+    outcolvals["Name/Title"] = wsnorm(Gauge_comment_match.group(1)+" "+Gauge_comment_match.group(3))
  
   # extract film gauge from title: can be like **35mm** or (35mm), or just eos, or at eos with extra verbiage
   Aspect_Ratio_title_match = re.match(r'(?i)^(.*?)(?:\*\*|\()(\d+)\s*mm(?:\*\*|\))(.*?)$', outcolvals["Name/Title"])
@@ -286,10 +292,9 @@ def film_format_rules(outcolvals,lncols,lnum):
     outcolvals["Name/Title"] = coretitle
     #if outcolvals["Aspect_Ratio"] == None:
     #  outcolvals["Aspect_Ratio"] = "UNKNOWN"
-    #print(" now title=\""+outcolvals["Name/Title"]+"\" gauge="+outcolvals["Motion_Picture_Details/Film_Gauge/Format"]+" aspect ratio="+outcolvals["Aspect_Ratio"])
-  # catch remaining film gauge in title unless preceded by "use" or "reduced/reduction from", e.g. "use 35mm" or "reduction from 35mm"
-  # easiest way to write "except when preced by (mult var. len. strs)" is to reverse string and match with negative look*ahead* assertion
-  if re.search(r'(?i)m\.?m\s*(53|61)(?!\s*(?:esu|morf (?:noit|de)cuder|si\W+[a-c]\W+tnirp))', outcolvals["Name/Title"][::-1]):
+    #print(" now title=\""+outcolvals["Name/Title"]+"\" gauge="+outcolvals["Motion_Picture_Details/Film_Gauge/Format"]+" aspect ratio="+("NONE" if outcolvals["Aspect_Ratio"] == None else outcolvals["Aspect_Ratio"]))
+  # catch remaining film gauge in title
+  if re.search(r'(?i)(35|16)\s*m\.?m', outcolvals["Name/Title"]):
     isbadrow += badrow(f"WARNING: row: {lnum}/"+outcolvals[objidcolname]+" gauge REMAINING in title: \""+outcolvals["Name/Title"]+"\"")
  
   # extract frame rate from aspect ratio, if present
@@ -303,10 +308,10 @@ def film_format_rules(outcolvals,lncols,lnum):
   if outcolvals["Aspect_Ratio"] != None:
     apect_ratio_and_Film_Gauge_match = re.match(r'^(.+?)\s+(\d+(?:\.\d+)?)\s*mm(\s*.*?)$', outcolvals["Aspect_Ratio"])
     if apect_ratio_and_Film_Gauge_match != None:
-      outcolvals["Aspect_Ratio"] = apect_ratio_and_Film_Gauge_match.group(1) + apect_ratio_and_Film_Gauge_match.group(3).strip()
       extracted_gauge = apect_ratio_and_Film_Gauge_match.group(2) + " mm."
       if "Motion_Picture_Details/Film_Gauge/Format" in outcolvals and outcolvals["Motion_Picture_Details/Film_Gauge/Format"] != None and extracted_gauge != outcolvals["Motion_Picture_Details/Film_Gauge/Format"]:
-        isbadrow += badrow(f"inconsistent film gauge info in line {lnum}: "+outcolvals["Motion_Picture_Details/Film_Gauge/Format"]+" vs "+extracted_gauge)
+        isbadrow += badrow(f"inconsistent film gauge info in line {lnum}/"+outcolvals[objidcolname]+": "+outcolvals["Motion_Picture_Details/Film_Gauge/Format"]+" from format vs "+extracted_gauge + " from "+outcolvals["Aspect_Ratio"])
+      outcolvals["Aspect_Ratio"] = apect_ratio_and_Film_Gauge_match.group(1) + apect_ratio_and_Film_Gauge_match.group(3).strip()
       outcolvals["Motion_Picture_Details/Film_Gauge/Format"] = extracted_gauge
  
   # if film gauge still not filled, that's a problem
