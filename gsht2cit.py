@@ -286,8 +286,10 @@ def film_format_rules(outcolvals,lncols,lnum):
     #if outcolvals["Aspect_Ratio"] == None:
     #  outcolvals["Aspect_Ratio"] = "UNKNOWN"
     #print(" now title=\""+outcolvals["Name/Title"]+"\" gauge="+outcolvals["Motion_Picture_Details/Film_Gauge/Format"]+" aspect ratio="+outcolvals["Aspect_Ratio"])
-  elif "35mm" in outcolvals["Name/Title"]:
-    print("WARNING: gauge REMAINING in title: \""+outcolvals["Name/Title"]+"\"")
+  # catch remaining film gauge in title unless preceded by "use" or "reduced/reduction from", e.g. "use 35mm" or "reduction from 35mm"
+  # easiest way to write "except when preced by (mult var. len. strs)" is to reverse string and match with negative look*ahead* assertion
+  if re.search(r'(?i)m\.?m\s*(53|61)(?!\s*(?:esu|morf (?:noit|de)cuder))', outcolvals["Name/Title"][::-1]):
+    isbadrow += badrow(f"WARNING: row: {lnum}/"+outcolvals[objidcolname]+" gauge REMAINING in title: \""+outcolvals["Name/Title"]+"\"")
  
   # extract frame rate from aspect ratio, if present
   if outcolvals["Aspect_Ratio"] != None:
