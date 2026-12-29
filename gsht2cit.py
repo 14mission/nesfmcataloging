@@ -272,8 +272,9 @@ def objid_rules(outcolvals,intsv,objid_base_seen,lncols,lnum):
 def film_format_rules(outcolvals,lncols,lnum):
   isbadrow = 0
  
-  # extract film gauge from title: can be like **35mm** or (35mm)
+  # extract film gauge from title: can be like **35mm** or (35mm), or just eos, or at eos with extra verbiage
   Aspect_Ratio_title_match = re.match(r'(?i)^(.*?)(?:\*\*|\()(\d+)\s*mm(?:\*\*|\))(.*?)$', outcolvals["Name/Title"])
+  if Aspect_Ratio_title_match == None: Aspect_Ratio_title_match = re.match(r'(?i)^(.*?)\W+(?:best\s*)*(35|16)\s*mm(?:\s(?:clip|print|only|re\W*issue))*\W*()$', outcolvals["Name/Title"])
   if Aspect_Ratio_title_match != None:
     #print("gauge in title: \""+outcolvals["Name/Title"]+"\"")
     coretitle = wsnorm(Aspect_Ratio_title_match.group(1) + " " + Aspect_Ratio_title_match.group(3))
@@ -288,7 +289,7 @@ def film_format_rules(outcolvals,lncols,lnum):
     #print(" now title=\""+outcolvals["Name/Title"]+"\" gauge="+outcolvals["Motion_Picture_Details/Film_Gauge/Format"]+" aspect ratio="+outcolvals["Aspect_Ratio"])
   # catch remaining film gauge in title unless preceded by "use" or "reduced/reduction from", e.g. "use 35mm" or "reduction from 35mm"
   # easiest way to write "except when preced by (mult var. len. strs)" is to reverse string and match with negative look*ahead* assertion
-  if re.search(r'(?i)m\.?m\s*(53|61)(?!\s*(?:esu|morf (?:noit|de)cuder))', outcolvals["Name/Title"][::-1]):
+  if re.search(r'(?i)m\.?m\s*(53|61)(?!\s*(?:esu|morf (?:noit|de)cuder|si\W+[a-c]\W+tnirp))', outcolvals["Name/Title"][::-1]):
     isbadrow += badrow(f"WARNING: row: {lnum}/"+outcolvals[objidcolname]+" gauge REMAINING in title: \""+outcolvals["Name/Title"]+"\"")
  
   # extract frame rate from aspect ratio, if present
